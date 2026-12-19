@@ -11,3 +11,5 @@ Right now, this repo is a sandbox where I'm:
 - Learning how version control and commits work
 - Practicing basic coding concepts (Python + C-language)
 - Testing out Markdown formatting
+
+###Author-Abdullah Ejaz
