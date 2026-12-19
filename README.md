@@ -12,4 +12,4 @@ Right now, this repo is a sandbox where I'm:
 - Practicing basic coding concepts (Python + C-language)
 - Testing out Markdown formatting
 
-##*Author-Abdullah Ejaz*
+## *Author-Abdullah Ejaz*
